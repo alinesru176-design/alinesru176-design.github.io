@@ -1,1 +1,0 @@
-# alinesru176-design.github.io
